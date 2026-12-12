@@ -1,0 +1,68 @@
+name: Update proxy status badge
+
+on:
+  schedule:
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check MTProto proxy port and update README timestamp
+        run: |
+          python3 - <<'PY'
+          import datetime, pathlib, re, socket
+
+          msk = datetime.timezone(datetime.timedelta(hours=3))
+          now = datetime.datetime.now(msk)
+          date_str = now.strftime("%d.%m.%Y")
+          dt_str = now.strftime("%d.%m.%Y %H:%M МСК")
+
+          ok = False
+          try:
+              s = socket.create_connection(("94.183.203.35", 443), timeout=5)
+              s.close()
+              ok = True
+          except Exception:
+              ok = False
+
+          readme = pathlib.Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+
+          badge = f"[![Updated](https://img.shields.io/badge/updated-{date_str}-orange)](#-бесплатный-прокси-для-telegram-в-1-клик)"
+          status_line = (
+              f"> 🟢 **Проверено автоматически: {dt_str}** · порт `443` (FakeTLS) отвечает"
+              if ok
+              else f"> 🟡 **Проверено автоматически: {dt_str}** · резервные ссылки в [@tg_proxy_soho](https://t.me/tg_proxy_soho)"
+          )
+
+          text = re.sub(
+              r"<!-- UPDATED:BADGE:START -->.*?<!-- UPDATED:BADGE:END -->",
+              f"<!-- UPDATED:BADGE:START -->\n{badge}\n<!-- UPDATED:BADGE:END -->",
+              text,
+              flags=re.S,
+          )
+          text = re.sub(
+              r"<!-- UPDATED:LINE:START -->.*?<!-- UPDATED:LINE:END -->",
+              f"<!-- UPDATED:LINE:START -->\n{status_line}\n<!-- UPDATED:LINE:END -->",
+              text,
+              flags=re.S,
+          )
+          readme.write_text(text, encoding="utf-8")
+          PY
+
+      - name: Commit updated status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: update proxy check status"
+            git push
+          fi
