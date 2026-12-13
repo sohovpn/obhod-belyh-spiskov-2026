@@ -12,7 +12,7 @@
 > В этом репозитории собраны рабочие способы обхода в 2026 году: **бесплатный MTProto-прокси (FakeTLS) для Telegram**, инструкция для **iPhone (когда INCY/Happ удалены из App Store)** и стабильный **безлимитный VLESS + XHTTP + CDN**.
 
 <!-- UPDATED:LINE:START -->
-> 🟢 **Проверено автоматически: 13.12.2026 16:37 МСК** · порт `443` (FakeTLS) отвечает
+> 🟢 **Проверено автоматически: 13.12.2026 01:25 МСК** · порт `443` (FakeTLS) отвечает
 <!-- UPDATED:LINE:END -->
 
 ---
@@ -32,7 +32,7 @@
 Если нужно быстро оживить **только Telegram** (чаты, каналы, медиа) без установки VPN:
 
 - **Подключить MTProto (FakeTLS `ee`):**
-  [🚀 Подключить прокси в Telegram](tg://proxy?server=94.183.203.35&port=443&secret=ee617624275d3dd2cdbbc349c1dc12008e7777772e6d6963726f736f66742e636f6d)
+  [🚀 Подключить прокси в Telegram](https://t.me/proxy?server=94.183.203.35&port=443&secret=ee617624275d3dd2cdbbc349c1dc12008e7777772e6d6963726f736f66742e636f6d)
 - **Ручной ввод:**
   - Сервер: `94.183.203.35`
   - Порт: `443`
@@ -91,10 +91,12 @@
 
 ---
 
-## 🔗 Полезные ссылки
+## 🔗 Полезные ссылки и гайды
 
 - 🤖 Бот Soho VPN (3 дня бесплатно): [@SohoVpnBot](https://t.me/SohoVpnBot?start=ad_gh1)
-- 🌐 Сайт и веб-кабинет без Telegram: [soho-vpn.org](https://soho-vpn.org)
+- 🌐 Сайт и веб-кабинет без Telegram: [soho-vpn.org](https://soho-vpn.org) ([МТС](https://soho-vpn.org/mts/) · [МегаФон](https://soho-vpn.org/megafon/) · [Билайн](https://soho-vpn.org/beeline/) · [t2](https://soho-vpn.org/t2/) · [iPhone Bozi](https://soho-vpn.org/iphone-bozi/) · [Без Telegram](https://soho-vpn.org/bez-telegram/))
+- 📰 Статьи на Telegraph: [Как вернуть YouTube и Instagram на iPhone через Bozi (2026)](https://telegra.ph/Udalili-INCY-Happ-i-V2Box-iz-rossijskogo-App-Store-kak-ya-vernul-YouTube-i-Instagram-na-iPhone-za-2-minuty-dekabr-2026-12-13) · [Разбор белых списков операторов и рабочие способы обхода](https://telegra.ph/Pochemu-4G-lovit-na-polnuyu-no-otkryvayutsya-tolko-Gosuslugi-i-banki-razbor-belyh-spiskov-i-rabochie-sposoby-obhoda-v-2026-12-13)
+- 🎬 Видео-инструкция Bozi на iPhone (2 мин): [YouTube — Точка доступа](https://www.youtube.com/watch?v=4fVw-3Uuql4)
 - ⚡ Канал с бесплатным прокси для Telegram: [@tg_proxy_soho](https://t.me/tg_proxy_soho)
 - 📢 Основной канал: [@soho_vpn](https://t.me/soho_vpn)
 - 📊 Карточка на VPN Статус: [vpnstatus.site/vpn/soho-vpn](https://vpnstatus.site/vpn/soho-vpn)
