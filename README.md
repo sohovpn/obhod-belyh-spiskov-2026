@@ -3,7 +3,7 @@
 [![Telegram прокси-канал](https://img.shields.io/badge/Telegram-@tg__proxy__soho-2CA5E0?logo=telegram&logoColor=white)](https://t.me/tg_proxy_soho)
 [![Proxy Status](https://img.shields.io/badge/MTProto_FakeTLS-online-brightgreen)](#-бесплатный-прокси-для-telegram-в-1-клик)
 <!-- UPDATED:BADGE:START -->
-[![Updated](https://img.shields.io/badge/updated-17.12.2026-orange)](#-бесплатный-прокси-для-telegram-в-1-клик)
+[![Updated](https://img.shields.io/badge/updated-18.12.2026-orange)](#-бесплатный-прокси-для-telegram-в-1-клик)
 <!-- UPDATED:BADGE:END -->
 [![Soho VPN](https://img.shields.io/badge/Обход_БС-3_дня_бесплатно-0ea5e9)](https://t.me/SohoVpnBot?start=ad_gh1)
 
@@ -12,7 +12,7 @@
 > В этом репозитории собраны рабочие способы обхода в 2026 году: **бесплатный MTProto-прокси (FakeTLS) для Telegram**, инструкция для **iPhone (когда INCY/Happ удалены из App Store)** и стабильный **безлимитный VLESS + XHTTP + CDN**.
 
 <!-- UPDATED:LINE:START -->
-> 🟢 **Проверено автоматически: 17.12.2026 21:54 МСК** · порт `443` (FakeTLS) отвечает
+> 🟢 **Проверено автоматически: 18.12.2026 04:06 МСК** · порт `443` (FakeTLS) отвечает
 <!-- UPDATED:LINE:END -->
 
 ---
